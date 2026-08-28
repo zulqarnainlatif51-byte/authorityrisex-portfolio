@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Environment Safeguard: Ensure fetch is writable if assigned by external scripts/polyfills -->
+    <script>
+      (function() {
+        try {
+          var originalFetch = window.fetch;
+          var descriptor = Object.getOwnPropertyDescriptor(window, 'fetch');
+          if (!descriptor || !descriptor.set || (!descriptor.writable && !descriptor.set)) {
+            var _currentFetch = originalFetch;
+            try {
+              Object.defineProperty(window, 'fetch', {
+                configurable: true,
+                enumerable: true,
+                get: function() {
+                  return _currentFetch;
+                },
+                set: function(val) {
+                  _currentFetch = val;
+                }
+              });
+            } catch (errWindow) {
+              try {
+                var proto = Object.getPrototypeOf(window);
+                if (proto) {
+                  Object.defineProperty(proto, 'fetch', {
+                    configurable: true,
+                    enumerable: true,
+                    get: function() {
+                      return _currentFetch;
+                    },
+                    set: function(val) {
+                      _currentFetch = val;
+                    }
+                  });
+                }
+              } catch (errProto) {}
+            }
+          }
+        } catch (e) {
+          // Silent fallback
+        }
+      })();
+    </script>
+
+    <title>Zulqarnain Latif | SEO Outreach Specialist &amp; Guest Posting Expert</title>
+    <meta name="description" content="Zulqarnain Latif is an SEO Outreach Specialist specializing in guest posting, link insertions, blogger outreach and quality publisher placements." />
+    <meta name="keywords" content="SEO Outreach, Guest Posting, Link Building, Blogger Outreach, SaaS Link Building, Digital PR, Off-Page SEO, Zulqarnain Latif, AuthorityRiseX" />
+    <meta name="author" content="Zulqarnain Latif" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://authorityrisex.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://authorityrisex.com/" />
+    <meta property="og:title" content="Zulqarnain Latif | SEO Outreach Specialist" />
+    <meta property="og:description" content="SEO outreach, guest posting and link building services for businesses, agencies and SEO teams." />
+    <meta property="og:site_name" content="AuthorityRiseX" />
+    <meta property="og:image" content="/assets/zulqarnain-profile.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zulqarnain Latif | SEO Outreach Specialist" />
+    <meta name="twitter:description" content="SEO outreach, guest posting and link building services for businesses, agencies and SEO teams." />
+    <meta name="twitter:image" content="/assets/zulqarnain-profile.jpg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Favicon (ZL Minimal High-Contrast Visual Identity) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23070B14' stroke='%2300E5FF' stroke-width='4' stroke-opacity='0.4'/%3E%3Ctext x='64' y='82' font-family='system-ui, -apple-system, sans-serif' font-size='56' font-weight='900' fill='%2300E5FF' text-anchor='middle' letter-spacing='-1'%3EZL%3C/text%3E%3C/svg%3E" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "AuthorityRiseX",
+      "founder": {
+        "@type": "Person",
+        "name": "Zulqarnain Latif",
+        "jobTitle": "SEO Outreach Specialist",
+        "description": "SEO Outreach Specialist focusing on guest posting, blogger outreach, and high-authority link building."
+      },
+      "description": "Strategic SEO outreach, guest posting, blogger outreach and link building service connecting brands with authoritative publishers.",
+      "url": "https://authorityrisex.com",
+      "serviceType": [
+        "Guest Posting",
+        "Link Insertions",
+        "Blogger Outreach",
+        "SEO Outreach",
+        "SaaS Link Building",
+        "Digital PR",
+        "Off-Page SEO"
+      ],
+      "areaServed": ["USA", "UK", "Canada", "Australia", "Europe", "UAE", "Singapore", "South Africa"]
+    }
+    </script>
+  </head>
+  <body class="bg-[#070B14] text-slate-100 selection:bg-[#00E5FF]/20 selection:text-[#00E5FF] antialiased overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
